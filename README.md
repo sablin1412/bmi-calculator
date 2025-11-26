@@ -5,4 +5,4 @@
 Демонстрация приложения: https://sablin1412.github.io/bmi-calculator
 ## Скриншоты
 
-![Главный экран калькулятора](../screenshots/bmi-main.png)
+![Главный экран калькулятора](screenshots/bmi-main.png)
