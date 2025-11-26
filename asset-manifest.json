@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/bmi-calculator/static/css/main.e6c13ad2.css",
+    "main.js": "/bmi-calculator/static/js/main.59955a77.js",
+    "static/js/453.90e0b20f.chunk.js": "/bmi-calculator/static/js/453.90e0b20f.chunk.js",
+    "index.html": "/bmi-calculator/index.html",
+    "main.e6c13ad2.css.map": "/bmi-calculator/static/css/main.e6c13ad2.css.map",
+    "main.59955a77.js.map": "/bmi-calculator/static/js/main.59955a77.js.map",
+    "453.90e0b20f.chunk.js.map": "/bmi-calculator/static/js/453.90e0b20f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.59955a77.js"
+  ]
+}
